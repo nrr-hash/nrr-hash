@@ -28,15 +28,6 @@ Every substantive factual claim is listed with its intended evidence before draf
 
 ---
 
-### Public Benchmarks & Tooling
-
-* **[search-benchmarks](https://github.com/nrr-hash/search-benchmarks)**: Deterministic measurement rigs and public data runs.
-  * **[The Magnifying Glass Problem](https://nrr-hash.github.io/search-benchmarks/magnifying-glass/)** (`ad-audit`): Source-fetching script and deterministic UTF-8 byte, codepoint, and syntactic dispersion audit of plain-text vacancy payloads.
-  * **[What the Dead Web Still Publishes](https://nrr-hash.github.io/search-benchmarks/dead-web/)** (`dead-web`): Concurrent probe testing sitemap/feed availability and edge deadline behaviour across 60 domains.
-* **Writing & Research:** [nathanielrobertson.net](https://nathanielrobertson.net)
-
----
-
 ### Availability & Status
 
 * **Location:** Based in Gozo (CET)
